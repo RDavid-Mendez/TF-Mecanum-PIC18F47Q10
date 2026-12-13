@@ -1,0 +1,24 @@
+make -f nbproject/Makefile-default.mk SUBPROJECTS= .build-conf
+make  -f nbproject/Makefile-default.mk dist/default/production/MPLABXProjects.production.hex
+make[2]: Entering directory 'C:/Users/Reick Mendez/Downloads/MPLABXProjects'
+"C:\Program Files\Microchip\xc8\v3.10\bin\xc8-cc.exe"  -mcpu=18F47Q10 -c   -mdfp="C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8"  -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -xassembler-with-cpp -mwarn=-3 -Wa,-a -DXPRJ_default=default  -msummary=-psect,-class,+mem,-hex,-file  -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mno-default-config-bits   -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto     -o build/default/production/vl53l0x.p1 vl53l0x.c 
+make[2]: Leaving directory 'C:/Users/Reick Mendez/Downloads/MPLABXProjects'
+make[2]: Entering directory 'C:/Users/Reick Mendez/Downloads/MPLABXProjects'
+"C:\Program Files\Microchip\xc8\v3.10\bin\xc8-cc.exe"  -mcpu=18F47Q10 -Wl,-Map=dist/default/production/MPLABXProjects.production.map  -DXPRJ_default=default  -Wl,--defsym=__MPLAB_BUILD=1   -mdfp="C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC18F-Q_DFP/1.30.487/xc8"  -memi=wordwrite -O0 -fasmfile -maddrqual=ignore -xassembler-with-cpp -mwarn=-3 -Wa,-a -msummary=-psect,-class,+mem,-hex,-file  -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mno-default-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto      -Wl,--memorysummary,dist/default/production/memoryfile.xml -o dist/default/production/MPLABXProjects.production.elf  build/default/production/main.p1 build/default/production/temporizador.p1 build/default/production/motores.p1 build/default/production/hcsr04.p1 build/default/production/infrarrojo.p1 build/default/production/vl53l0x.p1 build/default/production/lcd_i2c.p1     
+::: warning: (1311) missing configuration setting for config word 0x300003; using default
+::: warning: (1311) missing configuration setting for config word 0x300005; using default
+::: warning: (1311) missing configuration setting for config word 0x300006; using default
+
+18F47Q10 Memory Summary:
+    Program space        used  1CA5h (  7333) of 20000h bytes   (  5.6%)
+    Data space           used    D7h (   215) of   D1Fh bytes   (  6.4%)
+    Configuration bits   used     4h (     4) of     6h words   ( 66.7%)
+    EEPROM space         used     0h (     0) of   400h bytes   (  0.0%)
+    ID Location space    used     0h (     0) of   100h bytes   (  0.0%)
+
+make[2]: Leaving directory 'C:/Users/Reick Mendez/Downloads/MPLABXProjects'
+
+BUILD SUCCESSFUL (total time: 3s)
+Loading code from C:/Users/Reick Mendez/Downloads/MPLABXProjects/dist/default/production/MPLABXProjects.production.hex...
+Program loaded with pack,PIC18F-Q_DFP,1.30.487,Microchip
+Loading completed
