@@ -2,7 +2,7 @@
 
 Librerías en C de la unidad móvil con ruedas mecanum que evade obstáculos, desarrollada para el curso Microcontroladores (1AEL0256), sección 8521, Universidad Peruana de Ciencias Aplicadas, 2026-2.
 
-Autores: Francisco Vicente Peña Teran, Reick David Méndez Plasido, Dayana Roxana Nuñez Capristano y Marco Antonio Zelada Angulo.
+Autores: Francisco Vicente Peña Teran, Reick David Méndez Plasido y Dayana Roxana Nuñez Capristano.
 Docente: Kalun José Lau Gan.
 
 ## Herramientas
